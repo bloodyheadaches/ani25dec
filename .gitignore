@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+# Generated at build time — committing them is optional; the manifest
+# script regenerates all of these from public/photos/originals/ automatically.
+public/photos/thumbs/*
+!public/photos/thumbs/.gitkeep
+public/photos/converted/*
+!public/photos/converted/.gitkeep
+public/photos/web/*
+!public/photos/web/.gitkeep
+public/photos/previews/*
+!public/photos/previews/.gitkeep
+src/generated/photo-manifest.json
